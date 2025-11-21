@@ -1,0 +1,13 @@
+gradio
+pytesseract
+pdfplumber
+python-docx
+spacy
+sentence-transformers
+faiss-cpu
+transformers
+torch
+unstructured
+layoutparser
+PyJWT
+bcrypt
